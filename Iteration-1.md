@@ -13,5 +13,6 @@
 
 
 # Acceptance Criteria
-1. Mock up is easy to understand
-2. Proposal is reasonable
+1. Mock up is easy to understand.
+2. development plan is possible and can be done.
+2. Proposal is reasonable.
