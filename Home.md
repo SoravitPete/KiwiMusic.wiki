@@ -1,4 +1,5 @@
 ## Welcome to the KiwiMusic wiki!  
+KiwiMusic is a wiki web application for music. We have information about various songs. KiwiMusic is made for people who’re interested in music. You’ll know more songs and exchange ideas with other people who love music as well.
 
 ## Project document  
 
