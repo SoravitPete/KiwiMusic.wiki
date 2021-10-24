@@ -13,3 +13,7 @@ KiwiMusic is a wiki web application for music. We have information about various
 - [Krittamate Cherdpongtagit](https://github.com/kikikrittamate)
 - [Raweerot Panichsin](github.com/MyLife4What)
 - [Taweesap Inliang](https://github.com/noomtaweesap)
+
+## Iteration Plans
+
+- [[Iteration 1]]  
