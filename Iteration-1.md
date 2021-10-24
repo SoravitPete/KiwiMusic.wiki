@@ -1,5 +1,5 @@
 ## Goal
-1. create a project task board and Wiki on GitHub.
+1. Create a project task board and Wiki on GitHub.
 2. Complete mock-up model.
 
 ## Features
