@@ -5,8 +5,8 @@ create User authentication system for web application
 
 
 # Features
-1.register system    
-2.log in and log out system    
+1. register system    
+2. log in and log out system    
 
 
 
