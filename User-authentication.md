@@ -12,6 +12,6 @@ create User authentication system for web application
 
 
 
-# Acceptance Criteria
+# Acceptance Criteria  
 1. User can create account
 2. User can use account to do things in application.
