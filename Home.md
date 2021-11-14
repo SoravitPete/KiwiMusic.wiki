@@ -18,3 +18,5 @@ KiwiMusic is a wiki web application for music. We have information about various
 
 - [[Iteration 1]]  
 - [[Iteration 2]]  
+- [[User authentication]]  
+- [[Iteration 4]]  
